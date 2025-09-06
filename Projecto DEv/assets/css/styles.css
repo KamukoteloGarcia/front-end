@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    padding-top: 20px; /* Ajuste conforme a altura real do header */
+    overflow-x: hidden; /* Evita rolagem horizontal */
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 9999; /* Garante que o header fique acima de outros elementos */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+}
+
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Seção de apresentação */
+#seccao1 {
+    position: relative; /* Para posicionamento dos textos sobre a imagem */
+    text-align: center; /* Centraliza o texto */
+    padding: 50px 20px; /* Espaço interno */
+}
+.texto {
+    position: absolute;            /* Define a posição do elemento como absoluta em relação ao seu elemento pai posicionado */
+    left: 50%;                     /* Centraliza o elemento horizontalmente em relação ao pai, movendo-o 50% da largura do pai */
+    top: 40%;                      /* Define a posição do elemento 40% a partir do topo do pai */
+    transform: translateX(-50%);   /* Move o elemento 50% para a esquerda, ajustando-o para que fique exatamente centralizado horizontalmente */
+    color: #0056b3;                /* Define a cor do texto como um tom de azul */
+    font-size: 2em;                /* Aumenta o tamanho da fonte para 2 vezes o tamanho padrão */
+    font-weight: bold;             /* Define o peso da fonte como negrito */
+    opacity: 0;                    /* Define a opacidade inicial como 0, deixando o elemento invisível */
+    transition: opacity 1s ease;   /* Adiciona uma transição suave para a propriedade de opacidade, com duração de 1 segundo */
+}
+
+.visible {
+    opacity: 1;                    /* Define a opacidade como 1, tornando o elemento visível */
+}
+
+.hidden {
+    opacity: 0;                    /* Define a opacidade como 0, tornando o elemento invisível */
+}
+
+
+#slideImage {
+    width: 100%; /* Imagem ocupa toda a largura */
+    height: auto; /* Mantém a proporção */
+    opacity: 0.8; /* Transparência para destacar o texto */
+}
+
+
+
+.hidden {
+    display: none; /* Oculta o texto adicional inicialmente */
+}
+/* Rodapé */
+footer {
+    background-color:black; /* Cor de fundo do rodapé */
+    color: white; /* Cor do texto no rodapé */
+    padding: 20px; /* Espaço interno */
+    display: flex; /* Coloca os itens em linha */
+    flex-wrap: wrap; /* Permite quebra de linha para telas menores */
+    justify-content: space-around; /* Espaço igual entre as colunas */
+    text-align: center; /* Centraliza o texto */
+}
+
+footer h3 {
+    font-size: 1.5em; /* Tamanho do título */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+.redes-sociais ul {
+    list-style: none; /* Remove os marcadores da lista */
+    padding: 0; /* Remove o padding da lista */
+}
+
+.redes-sociais ul li {
+    margin: 5px 0; /* Espaço entre os links */
+}
+
+.redes-sociais ul li a {
+    color: white; /* Cor do texto */
+    text-decoration: none; /* Remove sublinhado */
+}
+
+.newsletter input[type="email"] {
+    padding: 10px; /* Espaço interno */
+    border-radius: 5px; /* Bordas arredondadas */
+    border: 1px solid #ddd; /* Borda do campo */
+    margin-right: 5px; /* Espaço entre o campo e o botão */
+}
+
+.newsletter button {
+    padding: 10px 20px; /* Espaço interno do botão */
+    background-color: #e6e5e113; /* Cor de fundo do botão */
+    color: #0056b3; /* Cor do texto */
+    border: none; /* Remove borda */
+    border-radius: 5px; /* Bordas arredondadas */
+    cursor: pointer; /* Muda o cursor ao passar o mouse */
+}
+
+.newsletter button:hover {
+    background-color: #ff9900; /* Cor ao passar o mouse */
+}
+
+.contato p {
+    font-size: 1em; /* Tamanho do texto */
+    margin: 5px 0; /* Espaço entre as linhas */
+}
+
+.direitos {
+    font-size: 0.9em; /* Tamanho menor para os direitos autorais */
+    margin-top: 10px; /* Espaço acima da seção */
+}
+/* Estilos da apresentação de slides */
+.slideshow-container {
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    position: relative;
+}
+
+.slide-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.text {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.fade {
+    animation: fade 1.5s ease-in-out;
+}
+/* Seção de cartões */
+.card-container {
+    display: flex; /* Coloca os cartões em linha */
+    justify-content: space-around; /* Espaço igual entre os cartões */
+    flex-wrap: wrap; /* Permite quebra de linha para telas menores */
+    padding: 40px 20px; /* Espaço interno */
+}
+
+.card {
+    background-color: #fff; /* Fundo branco para o cartão */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidade */
+    border-radius: 8px; /* Bordas arredondadas */
+    width: 300px; /* Largura fixa para cada cartão */
+    margin: 10px; /* Espaço ao redor dos cartões */
+    text-align: center; /* Centraliza conteúdo no cartão */
+    padding: 20px; /* Espaço interno */
+}
+
+.card .images1 img {
+    width: 100%; /* Imagem ocupa toda a largura do container */
+    height: auto; /* Mantém a proporção */
+    border-radius: 8px 8px 0 0; /* Arredonda o topo da imagem */
+}
+
+/* Título e descrição dos cartões */
+.card h1 {
+    font-size: 1.2em; /* Tamanho do título */
+    margin: 10px 0; /* Espaço acima e abaixo */
+    margin-left: -8mm;
+}
+
+.card p {
+    font-size: 1em; /* Tamanho da fonte do parágrafo */
+    color: #555; /* Cor do texto */
+    line-height: 1.6; /* Espaçamento entre linhas */
+    margin-bottom: 10px; /* Espaço abaixo do parágrafo */
+    font-weight: 400; /* Espessura do texto */
+    text-align: justify; /* Justificação do texto */
+    letter-spacing: 0.5px; /* Espaçamento entre letras */
+}
+/* Seção de Qualidades */
+.qualidades {
+    text-align: center; /* Centraliza o conteúdo */
+    padding: 40px 20px; /* Espaço interno */
+}
+
+.qualidades h2 {
+    font-size: 1.8em; /* Tamanho do título */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+}
+
+.qualidade-item {
+    display: inline-block; /* Permite itens lado a lado */
+    margin: 10px; /* Espaço entre os itens */
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+.qualidade-item img {
+    width: 100px; /* Define o tamanho das imagens */
+    height: 100px; /* Altura das imagens */
+}
+
+.qualidade-item p {
+    font-size: 1em; /* Tamanho do parágrafo */
+    color: #333; /* Cor do texto */
+}
